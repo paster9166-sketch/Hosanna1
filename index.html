@@ -1,0 +1,259 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="es"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="theme-color" content="#050505"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="apple-mobile-web-app-capable" content="yes"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;HOSANNA 3 | Salud y Belleza&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="manifest" href="data:application/json;base64,ewogICJuYW1lIjogIkhPU0FOTkEgMyIsCiAgInNob3J0X25hbWUiOiAiSE9TQU5OQSAzIiwKICAic3RhcnRfdXJsIjogIi4iLAogICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLAogICJiYWNrZ3JvdW5kX2NvbG9yIjogIiMwNTA1MDUiLAogICJ0aGVtZV9jb2xvciI6ICIjYzVhMDU5IiwKICAiaWNvbnMiOiBbCiAgICB7CiAgICAgICJzcmMiOiAiaHR0cHM6Ly9pLmltZ2JiLmNvbS9SbVp4YjJKL2xvZ28tZ2xvYmUucG5nIiwKICAgICAgInNpemVzIjogIjUxMng1MTIiLAogICAgICAidHlwZSI6ICJpbWFnZS9wbmciCiAgICB9CiAgXQp9"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--gold: #c5a059;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--white: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--black: #050505;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--noir-gradient: linear-gradient(180deg, rgba(5,5,5,1) 0%, rgba(20,20,20,1) 100%);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>body, html {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0; padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--black);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--white);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Garamond', serif; /* Элегантный шрифт под Hosanna */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 100%; overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>-webkit-tap-highlight-color: transparent;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* ----- ЛОГОТИП И ШАПКА ----- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>header {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 25px 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex; flex-direction: column; align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(5, 5, 5, 0.95);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>backdrop-filter: blur(15px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: fixed; top: 0; width: 100%; z-index: 1000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 1px solid rgba(197, 160, 89, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo-main {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 30px; font-weight: 400; display: flex; align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 4px; color: var(--white); text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Вращающийся золотой глобус вместо буквы "О" */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.globe-container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative; width: 34px; height: 34px; margin: 0 4px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.sphere {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%; height: 100%; border: 1.5px solid var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 50%; position: relative;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: spin 12s linear infinite;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: inset 0 0 10px rgba(197, 160, 89, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.meridian {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute; width: 100%; height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid rgba(197, 160, 89, 0.4);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 50%; top: 0; left: 0; animation: rotateMeridian 4s linear infinite;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Цифра 3 внизу справа от глобуса */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo-digit {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute; bottom: -2px; right: -6px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--gold); font-size: 12px; font-weight: 900;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-shadow: 0 0 5px rgba(0,0,0,1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo-sub {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 9px; color: var(--gold); text-transform: lowercase;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 6px; margin-top: 8px; font-style: italic;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* ----- СИСТЕМА ЭКРАНОВ ----- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.view {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: fixed; top: 0; left: 0; width: 100%; height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: var(--noir-gradient); display: none;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 130px 25px 100px; box-sizing: border-box;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow-y: auto; z-index: 10;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.view.active { display: block; animation: fadeIn 0.6s ease; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* ----- МЕНЮ ----- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#view-menu { display: none; flex-direction: column; justify-content: center; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#view-menu.active { display: flex; }</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.nav-card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 30px 20px; border-bottom: 1px solid rgba(197, 160, 89, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex; flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.nav-num { color: var(--gold); font-size: 11px; letter-spacing: 2px; margin-bottom: 5px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.nav-title { font-size: 28px; text-transform: uppercase; font-weight: 300; letter-spacing: 2px; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* ----- СПИСКИ И КАРТОЧКИ ----- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.list-entry {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,0.05);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex; justify-content: space-between; align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 17px; text-transform: uppercase; letter-spacing: 1px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.detail-img {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%; height: 350px; object-fit: cover;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>filter: grayscale(0.3) contrast(1.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid var(--gold); margin-bottom: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.detail-title { color: var(--gold); font-size: 26px; margin-bottom: 15px; text-transform: uppercase; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.detail-desc { line-height: 1.8; color: #ccc; font-size: 16px; margin-bottom: 30px; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* ----- КНОПКИ ----- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block; width: 100%; padding: 20px; margin-bottom: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase; letter-spacing: 3px; font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center; text-decoration: none; border-radius: 0;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: var(--transition);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-gold { background: var(--gold); color: var(--black); font-weight: bold; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-outline { border: 1px solid var(--gold); color: var(--gold); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* ----- АНИМАЦИИ ----- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes rotateMeridian { 0% { transform: scaleX(1); } 50% { transform: scaleX(0); } 100% { transform: scaleX(1); } }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* ФИКСИРОВАННАЯ КНОПКА СВЯЗИ */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.sticky-footer {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: fixed; bottom: 0; left: 0; width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(5,5,5,0.98); padding: 15px 25px 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-sizing: border-box; z-index: 1000;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header onclick="openView('view-menu')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="logo-main"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>H</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="globe-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="sphere"&gt;&lt;div class="meridian"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="logo-digit"&gt;3&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>SANNA</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="logo-sub"&gt;salud y belleza&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="view-menu" class="view active"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="nav-card" onclick="openView('view-servicios')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="nav-num"&gt;I&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="nav-title"&gt;Servicios&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="nav-card" onclick="openView('view-boutique')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="nav-num"&gt;II&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="nav-title"&gt;Boutique&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="nav-card" onclick="openView('view-interesante')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="nav-num"&gt;III&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="nav-title"&gt;Interesante&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="view-servicios" class="view"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 class="detail-title"&gt;Nuestros Servicios&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="list-servicios"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="btn btn-outline" style="margin-top:30px" onclick="openView('view-menu')"&gt;Regresar&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="view-detail" class="view"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;img id="item-img" src="" class="detail-img"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 id="item-title" class="detail-title"&gt;&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p id="item-desc" class="detail-desc"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a id="item-wa-btn" href="#" class="btn btn-gold"&gt;Reservar Cita&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button id="btn-back-to-list" class="btn btn-outline"&gt;Volver a la lista&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="view-boutique" class="view"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 class="detail-title"&gt;Boutique Exclusive&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="detail-desc"&gt;Colección de productos premium 2026 para el cuidado de la piel. Disponible próximamente.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="btn btn-outline" onclick="openView('view-menu')"&gt;Regresar&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="view-interesante" class="view"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 class="detail-title"&gt;Interesante&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="https://vogue.es" class="list-entry"&gt;Vogue Beauty &lt;span&gt;↗&lt;/span&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="https://www.lofficiel.com" class="list-entry"&gt;L'Officiel Trends &lt;span&gt;↗&lt;/span&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="btn btn-outline" style="margin-top:40px" onclick="openView('view-menu')"&gt;Regresar&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="sticky-footer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="https://wa.me/51992987458" class="btn btn-gold" style="margin-bottom:0"&gt;WhatsApp Directo&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const phone = "51992987458";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const servicios = [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 1, name: "Levantamiento de glúteos", img: "https://images.unsplash.com/photo-1590439474864-1599a0710ec2?w=800", desc: "Redefina su silueta con nuestra técnica avanzada no invasiva de levantamiento y tonificación." },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 2, name: "Ozonoterapia", img: "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=800", desc: "Tratamiento revitalizante que utiliza ozono médico para mejorar la oxigenación celular y el sistema inmune." },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 3, name: "Plasma Rico en Plaquetas", img: "https://images.unsplash.com/photo-1620331311520-246422ff82f9?w=800", desc: "Bioestimulación natural para rejuvenecer la piel utilizando los factores de crecimiento de su propia sangre." },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 4, name: "Podología Clínica", img: "https://images.unsplash.com/photo-1519415510271-e3c3659204c4?w=800", desc: "Cuidado médico integral para la salud y belleza de sus pies, tratando desde callosidades hasta afecciones ungueales." },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 5, name: "Limpieza Facial Profunda", img: "https://images.unsplash.com/photo-1512290901882-3bbd102fcf5e?w=800", desc: "Ritual de purificación intensa para eliminar impurezas y devolver el brillo natural a su rostro." },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 6, name: "Sueroterapia", img: "https://images.unsplash.com/photo-1536856424748-5c16361abba6?w=800", desc: "Cócteles de vitaminas y minerales intravenosos para una desintoxicación y revitalización inmediata." },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 7, name: "Masajes Reductores", img: "https://images.unsplash.com/photo-1544161515-4af6b1d462c2?w=800", desc: "Masajes técnicos diseñados para movilizar grasa localizada y modelar el contorno corporal." },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 8, name: "Depilación Laser", img: "https://images.unsplash.com/photo-1559599101-f09722fb4948?w=800", desc: "Tecnología láser de última generación para una piel suave y libre de vello de forma duradera." },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 9, name: "Tratamiento Anti-acné", img: "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800", desc: "Protocolo especializado para controlar el acné activo y regenerar las cicatrices cutáneas." },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 10, name: "Rinomodelación", img: "https://images.unsplash.com/photo-1512446813927-456410672d4b?w=800", desc: "Perfilado de la nariz sin cirugía mediante rellenos de ácido hialurónico de alta densidad." },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 11, name: "Hilos Tensores", img: "https://images.unsplash.com/photo-1620331311520-246422ff82f9?w=800", desc: "Lifting facial inmediato mediante hilos reabsorbibles que estimulan la producción de colágeno." }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function openView(id) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.view').forEach(v =&gt; v.classList.remove('active'));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById(id).classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>window.scrollTo(0,0);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function showDetail(item) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('item-img').src = item.img;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('item-title').innerText = item.name;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('item-desc').innerText = item.desc;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const msg = encodeURIComponent(`Hola Hosanna 3, deseo información sobre: ${item.name}`);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('item-wa-btn').href = `https://wa.me/${phone}?text=${msg}`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('btn-back-to-list').onclick = () =&gt; openView('view-servicios');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>openView('view-detail');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const container = document.getElementById('list-servicios');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>servicios.forEach(s =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const el = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>el.className = 'list-entry';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>el.innerHTML = `&lt;span&gt;${s.name}&lt;/span&gt; &lt;span style="color:var(--gold); font-weight:bold;"&gt;+&lt;/span&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>el.onclick = () =&gt; showDetail(s);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>container.appendChild(el);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// SERVICE WORKER ДЛЯ PWA</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if ('serviceWorker' in navigator) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>navigator.serviceWorker.register('data:text/javascript;base64,c2VsZi5hZGRFdmVudExpc3RlbmVyKCdmZXRjaCcsIGZ1bmN0aW9uKGV2ZW50KSB7IH0pOw==');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
